@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="de-CH">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sepnitze Kartenspiel</title>
-<meta name="description" content="Sepnitze: das Kartenspiel mit der magischen Sieben. Zu zweit oder zu viert im Team gegen den Computer, mit Tutorial und drei Schwierigkeitsgraden.">
+<meta name="description" content="Sepnitze: das Kartenspiel mit der magischen Sieben. Zu zweit oder zu viert im Team gegen den Computer. Deutsch, Français, Italiano, Hrvatski, English.">
 <meta name="theme-color" content="#2f7a94">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Shrikhand&family=Barlow:wght@500;700;800&display=swap">
@@ -157,6 +157,10 @@ html{background:#2f7a94}body{background-color:transparent}
 .lv button[aria-pressed=true]{background:var(--rim);box-shadow:inset 0 0 0 2px var(--blk)}
 dialog .lv{background:var(--bg);box-shadow:0 0 0 3px var(--bg)}
 
+#langs{display:grid;gap:8px}#langs button{min-height:48px;padding:10px 14px;border-radius:6px;background:var(--bg);text-align:left}
+#langs button[aria-pressed=true]{background:var(--rim);box-shadow:inset 0 0 0 2px var(--blk)}
+.lk .link{padding:0 4px}.big,.score span{overflow-wrap:break-word}
+
 /* Brettspiele in den freien Ecken des Tischs */
 #felt{--bz:clamp(112px,20vw,190px);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%237c4a16%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%23b9762c%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23e2a550%22/%3E%3Cg fill=%22none%22 stroke=%22%232e2d33%22 stroke-width=%223%22%3E%3Crect x=%22-50%22 y=%22-50%22 width=%22100%22 height=%22100%22/%3E%3Crect x=%22-33%22 y=%22-33%22 width=%2266%22 height=%2266%22/%3E%3Crect x=%22-16%22 y=%22-16%22 width=%2232%22 height=%2232%22/%3E%3Cpath d=%22M0-50v34M0 50V16M-50 0h34M50 0H16%22/%3E%3C/g%3E%3Cellipse cx=%22-47%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%22-50%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%22-51%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-51%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%223%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%220%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%22-1%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-1%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2253%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2250%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%2249%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%2249%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2219%22 cy=%2220%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%2215%22 cy=%2214%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%2215%22 cy=%2214%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%22-30%22 cy=%224%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%22-33%22 cy=%220%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%22-34%22 cy=%22-2%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%22-34%22 cy=%22-2%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2253%22 cy=%2254%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%2249%22 cy=%2248%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%2249%22 cy=%2248%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%223%22 cy=%2237%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%220%22 cy=%2233%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%22-1%22 cy=%2231%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%22-1%22 cy=%2231%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") -10px -8px/var(--bz) auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%235b2e14%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%238a4a22%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23fff6e6%22/%3E%3Cg fill=%22%232e2d33%22%3E%3Cpath d=%22M-60 -45h15v15h-15z%22/%3E%3Cpath d=%22M-60 -15h15v15h-15z%22/%3E%3Cpath d=%22M-60 15h15v15h-15z%22/%3E%3Cpath d=%22M-60 45h15v15h-15z%22/%3E%3Cpath d=%22M-45 -60h15v15h-15z%22/%3E%3Cpath d=%22M-45 -30h15v15h-15z%22/%3E%3Cpath d=%22M-45 0h15v15h-15z%22/%3E%3Cpath d=%22M-45 30h15v15h-15z%22/%3E%3Cpath d=%22M-30 -45h15v15h-15z%22/%3E%3Cpath d=%22M-30 -15h15v15h-15z%22/%3E%3Cpath d=%22M-30 15h15v15h-15z%22/%3E%3Cpath d=%22M-30 45h15v15h-15z%22/%3E%3Cpath d=%22M-15 -60h15v15h-15z%22/%3E%3Cpath d=%22M-15 -30h15v15h-15z%22/%3E%3Cpath d=%22M-15 0h15v15h-15z%22/%3E%3Cpath d=%22M-15 30h15v15h-15z%22/%3E%3Cpath d=%22M0 -45h15v15h-15z%22/%3E%3Cpath d=%22M0 -15h15v15h-15z%22/%3E%3Cpath d=%22M0 15h15v15h-15z%22/%3E%3Cpath d=%22M0 45h15v15h-15z%22/%3E%3Cpath d=%22M15 -60h15v15h-15z%22/%3E%3Cpath d=%22M15 -30h15v15h-15z%22/%3E%3Cpath d=%22M15 0h15v15h-15z%22/%3E%3Cpath d=%22M15 30h15v15h-15z%22/%3E%3Cpath d=%22M30 -45h15v15h-15z%22/%3E%3Cpath d=%22M30 -15h15v15h-15z%22/%3E%3Cpath d=%22M30 15h15v15h-15z%22/%3E%3Cpath d=%22M30 45h15v15h-15z%22/%3E%3Cpath d=%22M45 -60h15v15h-15z%22/%3E%3Cpath d=%22M45 -30h15v15h-15z%22/%3E%3Cpath d=%22M45 0h15v15h-15z%22/%3E%3Cpath d=%22M45 30h15v15h-15z%22/%3E%3C/g%3E%3C/g%3E%3Cg transform=%22translate(-34 -14) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23cbb48f%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23cbb48f%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23cbb48f%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23cbb48f%22/%3E%3C/g%3E%3Cg transform=%22translate(8 6) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%232e2d33%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%234b4a54%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%232e2d33%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%232e2d33%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%232e2d33%22/%3E%3C/g%3E%3Cg transform=%22translate(4 46) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23cbb48f%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23cbb48f%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23cbb48f%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23cbb48f%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") right -10px top -6px/var(--bz) auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%23235a77%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%233f8bb0%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23f7ead9%22/%3E%3Crect x=%22-58%22 y=%22-58%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%23c8343c%22/%3E%3Ccircle cx=%22-38%22 cy=%22-38%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%2218%22 y=%22-58%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%23f6c51b%22/%3E%3Ccircle cx=%2238%22 cy=%22-38%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%2218%22 y=%2218%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%234f8f63%22/%3E%3Ccircle cx=%2238%22 cy=%2238%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%22-58%22 y=%2218%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%233f8bb0%22/%3E%3Ccircle cx=%22-38%22 cy=%2238%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-54%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-41%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-28%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2228%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2241%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2254%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-54%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-41%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-28%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2228%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2241%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2254%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-54%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-41%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-28%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2228%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2241%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2254%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-54%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-41%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-28%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2228%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2241%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2254%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Cpath d=%22M0-14 14 0 0 14-14 0z%22 fill=%22%232e2d33%22/%3E%3C/g%3E%3Cg transform=%22translate(-16 -26) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%238f1f2b%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23e0525a%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%238f1f2b%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%238f1f2b%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23e0525a%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%238f1f2b%22/%3E%3C/g%3E%3Cg transform=%22translate(38 -8) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23b98b1c%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23f6c51b%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23b98b1c%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23b98b1c%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23f6c51b%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23b98b1c%22/%3E%3C/g%3E%3Cg transform=%22translate(-4 36) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23336b45%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%235fa873%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23336b45%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23336b45%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%235fa873%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23336b45%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") -10px calc(100% + 12px)/var(--bz) auto no-repeat,repeating-conic-gradient(#c8343c 0 25%,#b32b36 0 50%) 0 0/92px 92px}
 </style>
@@ -172,37 +176,38 @@ dialog .lv{background:var(--bg);box-shadow:0 0 0 3px var(--bg)}
 
 <main id="start">
   <div class="pan" id="pA1"></div><div class="pan" id="pB1"></div>
-  <div class="ttl"><div class="suits" id="suits"></div><h1>Sepnitze</h1><p>Das Kartenspiel, bei dem die Sieben alles verändern kann.</p></div>
+  <div class="ttl"><div class="suits" id="suits"></div><h1>Sepnitze</h1><p data-t="tag">Das Kartenspiel, bei dem die Sieben alles verändern kann.</p></div>
   <div class="pan" id="pC1"></div><div class="pan" id="pD1"></div><div class="pan" id="pE1"></div>
   <div class="lv" role="group" aria-label="Schwierigkeit"></div>
-  <button class="big r" id="go4">Zu viert im Team<small>Du und Ueli gegen Vreni und Beat</small></button><button class="big b" id="go2">Zu zweit<small>Du gegen Vreni</small></button>
-  <div class="lk"><button class="link" id="learnB">Tutorial</button><button class="link" id="rules1">Spielregeln</button></div>
+  <button class="big r" id="go4" data-t="go4">Zu viert im Team<small>Du und Ueli gegen Vreni und Beat</small></button><button class="big b" id="go2" data-t="go2">Zu zweit<small>Du gegen Vreni</small></button>
+  <div class="lk"><button class="link" id="learnB" data-t="tut">Tutorial</button><button class="link" id="rules1" data-t="rulesB">Spielregeln</button><button class="link lang"></button></div>
 </main>
 
 <main id="game" class="page" hidden>
-  <header><div id="tut" hidden></div><div class="score"><span id="nA"></span><span class="num" id="pA"></span></div><div class="score b"><span id="nB"></span><span class="num" id="pB"></span></div><button id="menu">Menü</button></header>
+  <header><div id="tut" hidden></div><div class="score"><span id="nA"></span><span class="num" id="pA"></span></div><div class="score b"><span id="nB"></span><span class="num" id="pB"></span></div><button id="menu" data-t="menu">Menü</button></header>
   <div id="board"><div id="felt"></div><button id="deck" disabled><span id="deckC"></span><span id="deckN"></span></button></div>
   <div id="msg" aria-live="polite"></div>
   <div id="hand"></div>
 </main>
 
-<dialog id="learn"><h2>Tutorial</h2><p>Ueli zeigt dir das Spiel in sieben kurzen Stichen. Danach folgt eine Übungspartie mit Tipps.</p><div id="list"></div><div class="row"><button class="link" id="learnX">Schliessen</button></div></dialog>
-<dialog id="ask"><h2>Schon mal gespielt?</h2><p>Falls nicht, zeigt dir Ueli die Regeln Stich für Stich.</p><div class="row"><button class="btn two" id="askNo">Nein, zeig es mir</button><button class="btn" id="askYes">Ja, losspielen</button></div></dialog>
-<dialog id="opts"><h2>Pause</h2><p id="now"></p><div class="row"><button class="btn two" id="cont">Weiterspielen</button><button class="btn" id="speed"></button><button class="btn" id="learn2">Tutorial</button><button class="btn" id="rules2">Spielregeln</button><button class="btn" id="quit">Spiel beenden</button></div></dialog>
+<dialog id="tongue"><h2 id="langT"></h2><div id="langs"></div></dialog>
+<dialog id="learn"><h2 data-t="tut">Tutorial</h2><p data-t="learnP">Ueli zeigt dir das Spiel in sieben kurzen Stichen. Danach folgt eine Übungspartie mit Tipps.</p><div id="list"></div><div class="row"><button class="link" id="learnX" data-t="close">Schliessen</button></div></dialog>
+<dialog id="ask"><h2 data-t="askH">Schon mal gespielt?</h2><p data-t="askP">Falls nicht, zeigt dir Ueli die Regeln Stich für Stich.</p><div class="row"><button class="btn two" id="askNo" data-t="askNo">Nein, zeig es mir</button><button class="btn" id="askYes" data-t="askYes">Ja, losspielen</button></div></dialog>
+<dialog id="opts"><h2 data-t="pause">Pause</h2><p id="now"></p><div class="row"><button class="btn two" id="cont" data-t="cont">Weiterspielen</button><button class="btn" id="speed"></button><button class="btn lang"></button><button class="btn" id="learn2" data-t="tut">Tutorial</button><button class="btn" id="rules2" data-t="rulesB">Spielregeln</button><button class="btn" id="quit" data-t="quit">Spiel beenden</button></div></dialog>
 <dialog id="rules">
-  <h2>So wird gespielt</h2>
-  <p>Sammle mehr Punkte als alle anderen. Gespielt wird mit 36 Karten, von der Sechs bis zum Ass.</p>
-  <h3>Teams zu viert</h3><p>Wer sich gegenübersitzt, spielt zusammen, und die Punkte werden gemeinsam gezählt. Du spielst mit Ueli gegen Vreni und Beat.</p>
-  <h3>Schwierigkeit</h3><p>Einfach: Die Gegner legen oft unüberlegt. Mittel: Sie spielen solide. Schwer: Sie merken sich gespielte Karten und planen voraus. Deine Karten sehen sie nie. Ueli spielt immer auf mittlerer Stufe.</p>
-  <h3>Punkte</h3><p>Jedes Ass und jede Zehn zählt 10, der letzte Stich nochmals 10. Die Sieben zählt nichts. Insgesamt sind 90 Punkte im Spiel.</p>
-  <h3>Stechen</h3><p>Jemand spielt eine Karte aus, danach legen die anderen je eine beliebige Karte. Wer dieselbe Kartenhöhe legt, übernimmt den Stich. Farben spielen keine Rolle.</p>
-  <h3>Erwidern</h3><p>Hat das andere Team deine ausgespielte Karte gestochen, kannst du mit einer passenden Karte erwidern. Dann legen alle anderen nochmals eine Karte. Kannst oder willst du nicht, ist der Stich vorbei.</p>
-  <h3>Die Sieben</h3><p>Sie sticht jede Karte. Die zuerst ausgespielte Karte bestimmt aber weiterhin den Stich: Liegt eine Sieben auf einem Ass, erwiderst du mit einem Ass oder einer Sieben. Wird eine Sieben als erste Karte ausgespielt, sticht nur eine weitere Sieben. Die Sieben selbst bringt nie Punkte.</p>
-  <h3>Karten ordnen</h3><p>Zieh eine Karte in deiner Hand auf eine andere, dann tauschen die beiden den Platz. Das geht auch, während die anderen spielen.</p>
-  <h3>Nachziehen</h3><p>Nach jedem Stich ziehen alle wieder auf vier Karten auf, solange der Stapel reicht. Wer den Stich gewonnen hat, bekommt immer die erste Karte und spielt als Nächstes aus.</p>
-  <div class="row"><button class="btn two" id="closeRules">Verstanden</button></div>
+  <h2 data-t="R0">So wird gespielt</h2>
+  <p data-t="R1">Sammle mehr Punkte als alle anderen. Gespielt wird mit 36 Karten, von der Sechs bis zum Ass.</p>
+  <h3 data-t="R2">Teams zu viert</h3><p data-t="R3">Wer sich gegenübersitzt, spielt zusammen, und die Punkte werden gemeinsam gezählt. Du spielst mit Ueli gegen Vreni und Beat.</p>
+  <h3 data-t="R4">Schwierigkeit</h3><p data-t="R5">Einfach: Die Gegner legen oft unüberlegt. Mittel: Sie spielen solide. Schwer: Sie merken sich gespielte Karten und planen voraus. Deine Karten sehen sie nie. Ueli spielt immer auf mittlerer Stufe.</p>
+  <h3 data-t="R6">Punkte</h3><p data-t="R7">Jedes Ass und jede Zehn zählt 10, der letzte Stich nochmals 10. Die Sieben zählt nichts. Insgesamt sind 90 Punkte im Spiel.</p>
+  <h3 data-t="R8">Stechen</h3><p data-t="R9">Jemand spielt eine Karte aus, danach legen die anderen je eine beliebige Karte. Wer dieselbe Kartenhöhe legt, übernimmt den Stich. Farben spielen keine Rolle.</p>
+  <h3 data-t="R10">Erwidern</h3><p data-t="R11">Hat das andere Team deine ausgespielte Karte gestochen, kannst du mit einer passenden Karte erwidern. Dann legen alle anderen nochmals eine Karte. Kannst oder willst du nicht, ist der Stich vorbei.</p>
+  <h3 data-t="R12">Die Sieben</h3><p data-t="R13">Sie sticht jede Karte. Die zuerst ausgespielte Karte bestimmt aber weiterhin den Stich: Liegt eine Sieben auf einem Ass, erwiderst du mit einem Ass oder einer Sieben. Wird eine Sieben als erste Karte ausgespielt, sticht nur eine weitere Sieben. Die Sieben selbst bringt nie Punkte.</p>
+  <h3 data-t="R14">Karten ordnen</h3><p data-t="R15">Zieh eine Karte in deiner Hand auf eine andere, dann tauschen die beiden den Platz. Das geht auch, während die anderen spielen.</p>
+  <h3 data-t="R16">Nachziehen</h3><p data-t="R17">Nach jedem Stich ziehen alle wieder auf vier Karten auf, solange der Stapel reicht. Wer den Stich gewonnen hat, bekommt immer die erste Karte und spielt als Nächstes aus.</p>
+  <div class="row"><button class="btn two" id="closeRules" data-t="ok">Verstanden</button></div>
 </dialog>
-<dialog id="end"><h2 id="endT"></h2><div id="endR"></div><p id="tally" style="margin-top:12px"></p><div class="lv" role="group" aria-label="Schwierigkeit"></div><div class="row"><button class="btn two" id="again">Nochmals spielen</button><button class="link" id="home">Zum Start</button></div></dialog>
+<dialog id="end"><h2 id="endT"></h2><div id="endR"></div><p id="tally" style="margin-top:12px"></p><div class="lv" role="group" aria-label="Schwierigkeit"></div><div class="row"><button class="btn two" id="again" data-t="again">Nochmals spielen</button><button class="link" id="home" data-t="home">Zum Start</button></div></dialog>
 
 <script>
 {
@@ -274,8 +279,104 @@ function smart(G,p,N=120){
 /* Ueli, dein Partner, spielt immer auf mittlerer Stufe */
 const think=(G,p)=>p%2===0||G.lvl==null||G.lvl===1?ai(G,p):G.lvl===2?smart(G,p):weak(G,p);
 /*END*/
-const $=id=>document.getElementById(id),NAMES=['Du','Vreni','Ueli','Beat'],SUIT=['Pik','Herz','Karo','Kreuz'];
-const L=r=>({11:'B',12:'D',13:'K',14:'A'}[r]||r),LONG=r=>({7:'Sieben',10:'Zehn',11:'Bauer',12:'Dame',13:'König',14:'Ass'}[r]||L(r));
+const $=id=>document.getElementById(id),NAMES=['Du','Vreni','Ueli','Beat'];
+/*I18N*/
+/* Texte aller Sprachen. Feste deutsche Texte stehen im HTML (data-t), die deutschen Lektionen in LES. */
+const TX={
+de:{name:'Deutsch',L:{11:'B',12:'D',13:'K',14:'A'},C:{6:'die 6',7:'die 7',8:'die 8',9:'die 9',10:'die 10',11:'den Bauern',12:'die Dame',13:'den König',14:'das Ass'},
+ N:{7:'Sieben',10:'Zehn',11:'Bauer',12:'Dame',13:'König',14:'Ass'},S:['Pik','Herz','Karo','Kreuz'],aria:'{s} {c}',aPts:', 10 Punkte',aHit:', sticht',aOk:', richtige Karte',
+ lv:['Einfach','Mittel','Schwer'],diff:'Schwierigkeit',diffIs:'Schwierigkeit: {l}',slow:'Tempo: gemütlich',fast:'Tempo: schnell',lang:'Sprache',
+ you:'Du',us:'Du & Ueli',pts:'{n} Punkte',nopts:'keine Punkte',win:'{w} holt den Stich: {p}.',winM:'{w} holt den Stich für euch: {p}.',win0:'Du holst den Stich: {p}.',
+ think:'{w} überlegt …',beaten:'{w} hat gestochen. Erwidern?',turn:'{w} ist dran …',lead:'Du spielst aus. Wähle eine Karte.',hit:'Stich mit {c} oder 7, sonst abwerfen.',hit7:'Stich mit einer 7, sonst abwerfen.',keep:'Der Stich gehört {w}. Gib Punkte dazu!',
+ deck:'Stapel, {n} Karten',first:'{w} hat gewonnen und bekommt die erste Karte.',first0:'Du hast gewonnen und bekommst die erste Karte.',tap:'Tippe auf den Stapel. {w} bekommt die erste Karte.',tap0:'Tippe auf den Stapel. Du bekommst die erste Karte.',refill:'Nach jedem Stich füllt ihr auf vier Karten auf. ',
+ inT:'im Stich',lesson:'Lektion {n} von 7: {t}',done:'✓ geschafft',prac:'Übungspartie mit Tipps',pracS:'Übungspartie',more:'Weiter',go:'Los',pass:'Abgeben',
+ tPass:'Gib den Stich ab. Es liegen keine Punkte darin, spar deine Karten.',tReply:'Erwidere und leg {c}, im Stich liegen {n} Punkte.',tLead:'Spiel {c} aus. ',tMany:'Davon hast du mehrere und kannst erwidern.',tNone:'Du hast gerade nichts Besseres.',tLow:'Ohne Punkte riskierst du wenig.',
+ tTake:'Stich und leg {c}, im Stich liegen {n} Punkte.',tTake0:'Stich und leg {c}. Wer den Stich holt, spielt als Nächstes aus.',tDrop:'Wirf {c} ab. ',tDropP:'Leider musst du Punkte hergeben.',tDropN:'So bekommt Vreni keine Punkte dazu.',tLast:'Achtung, der letzte Stich zählt 10 Punkte extra! ',
+ won4:'Ihr gewinnt!',won2:'Du gewinnst!',lost4:'Vreni & Beat gewinnen',lost2:'Vreni gewinnt',last:' (letzter Stich)',tally:'Siege auf Stufe {l}: {a} von {b}'},
+fr:{name:'Français',L:{11:'V',12:'D',13:'R',14:'A'},C:{6:'le 6',7:'le 7',8:'le 8',9:'le 9',10:'le 10',11:'le valet',12:'la dame',13:'le roi',14:"l’as"},
+ N:{7:'sept',10:'dix',11:'valet',12:'dame',13:'roi',14:'as'},S:['pique','cœur','carreau','trèfle'],aria:'{c} de {s}',aPts:', 10 points',aHit:', prend le pli',aOk:', bonne carte',
+ lv:['Facile','Moyen','Difficile'],diff:'Difficulté',diffIs:'Difficulté : {l}',slow:'Vitesse : tranquille',fast:'Vitesse : rapide',lang:'Langue',
+ you:'Toi',us:'Toi & Ueli',pts:'{n} points',nopts:'aucun point',win:'{w} remporte le pli : {p}.',winM:'{w} remporte le pli pour vous : {p}.',win0:'Tu remportes le pli : {p}.',
+ think:'{w} réfléchit …',beaten:'{w} a pris le pli. Répliquer ?',turn:'Au tour de {w} …',lead:'À toi de commencer. Choisis une carte.',hit:'Prends avec {c} ou 7, sinon défausse-toi.',hit7:'Prends avec un 7, sinon défausse-toi.',keep:'Le pli est à {w}. Ajoute des points !',
+ deck:'Pioche, {n} cartes',first:'{w} a gagné et reçoit la première carte.',first0:'Tu as gagné et tu reçois la première carte.',tap:'Touche la pioche. {w} reçoit la première carte.',tap0:'Touche la pioche. Tu reçois la première carte.',refill:'Après chaque pli, vous complétez à quatre cartes. ',
+ inT:'dans le pli',lesson:'Leçon {n} sur 7 : {t}',done:'✓ réussi',prac:'Partie d’essai avec conseils',pracS:'Partie d’essai',more:'Suite',go:'Jouer',pass:'Laisser',
+ tPass:'Laisse le pli. Il ne contient aucun point, garde tes cartes.',tReply:'Réplique avec {c}, il y a {n} points dans le pli.',tLead:'Commence avec {c}. ',tMany:'Tu en as plusieurs et tu peux répliquer.',tNone:'Tu n’as rien de mieux pour l’instant.',tLow:'Sans points, tu risques peu.',
+ tTake:'Prends avec {c}, il y a {n} points dans le pli.',tTake0:'Prends avec {c}. Qui remporte le pli commence le suivant.',tDrop:'Défausse {c}. ',tDropP:'Hélas, tu dois donner des points.',tDropN:'Ainsi, Vreni ne gagne pas de points en plus.',tLast:'Attention, le dernier pli rapporte 10 points de plus ! ',
+ won4:'Vous gagnez !',won2:'Tu gagnes !',lost4:'Vreni & Beat gagnent',lost2:'Vreni gagne',last:' (dernier pli)',tally:'Victoires en {l} : {a} sur {b}',
+ h:{tag:'Le jeu de cartes où le sept peut tout changer.',go4:'À quatre en équipe<small>Toi et Ueli contre Vreni et Beat</small>',go2:'À deux<small>Toi contre Vreni</small>',tut:'Tutoriel',rulesB:'Règles',menu:'Menu',learnP:'Ueli te montre le jeu en sept plis courts. Ensuite, une partie d’essai avec des conseils t’attend.',close:'Fermer',askH:'Tu as déjà joué ?',askP:'Sinon, Ueli te montre les règles pli par pli.',askNo:'Non, montre-moi',askYes:'Oui, jouer',pause:'Pause',cont:'Continuer',quit:'Quitter la partie',ok:'Compris',again:'Rejouer',home:'Accueil'},
+ R:['Comment jouer','Marque plus de points que les autres. On joue avec 36 cartes, du six à l’as.','Équipes à quatre','Ceux qui sont assis face à face jouent ensemble et leurs points sont additionnés. Tu joues avec Ueli contre Vreni et Beat.','Difficulté','Facile : les adversaires jouent souvent sans réfléchir. Moyen : ils jouent correctement. Difficile : ils retiennent les cartes jouées et anticipent. Ils ne voient jamais tes cartes. Ueli joue toujours au niveau moyen.','Points','Chaque as et chaque dix vaut 10, et le dernier pli rapporte encore 10. Le sept ne vaut rien. Il y a 90 points en tout.','Prendre','Quelqu’un pose une première carte, puis chacun des autres pose la carte de son choix. Qui pose une carte de même valeur prend le pli. Les couleurs ne comptent pas.','Répliquer','Si l’autre équipe a pris ta carte de départ, tu peux répliquer avec une carte qui convient. Tous les autres posent alors encore une carte. Si tu ne peux ou ne veux pas, le pli est terminé.','Le sept','Il prend toutes les cartes. Mais c’est toujours la première carte qui détermine le pli : si un sept est posé sur un as, tu répliques avec un as ou un sept. Si le pli commence par un sept, seul un autre sept peut le prendre. Le sept lui-même ne rapporte jamais de points.','Ranger ses cartes','Fais glisser une carte de ta main sur une autre : les deux échangent leur place. C’est possible aussi pendant que les autres jouent.','Piocher','Après chaque pli, tout le monde complète sa main à quatre cartes, tant qu’il reste des cartes dans la pioche. Qui a remporté le pli reçoit toujours la première carte et commence le pli suivant.'],
+ X:[['Prendre','Salut, moi c’est Ueli ! Vreni va commencer …',[['Vreni a posé un 8. Avec la même valeur, tu prends le pli. Quelle carte convient ?','Celle-ci ne prend pas. Il te faut la même valeur que Vreni, donc un 8.']],'Pris ! Seule la valeur compte, la couleur n’a aucune importance.'],
+ ['Se défausser','Parfois, tu ne peux pas prendre …',[['Rien dans ta main ne va sur le roi. Tu dois quand même poser une carte. Choisis-en une sans points.','Stop ! Cette carte vaut 10 points, et ils iraient à Vreni. Prends-en une autre.']],'Bien joué. Vreni remporte le pli, mais il lui rapporte 0 point.'],
+ ['Les points','',[['Seuls les as et les dix rapportent des points : 10 chacun. Joue ton 10.','Celle-ci ne rapporte rien. Cherche la carte marquée « +10 ».']],'Un as ne prend pas un 10 ! Le pli reste à toi : 10 + 10 = 20 points.'],
+ ['Le sept','Voici la carte magique …',[['Un as ! Tu n’en as pas, mais tu as un 7. Il prend toutes les cartes.','Celle-ci ne prend pas un as. Choisis le 7 jaune.']],'Le 7 vaut 0 point, mais il te rapporte l’as : 10 points.'],
+ ['Répliquer','',[['Tu as deux 9, c’est fort. Joues-en un.','Joue plutôt un 9, tu en as deux.'],['Vreni a pris avec son 9. Comme c’est toi qui as commencé, tu peux répliquer !','Tu ne peux pas répliquer avec ça. Il te faut encore un 9.']],'Repris ! Ensuite, chacun pose encore une carte, et Vreni te donne son 10.'],
+ ['Contrer le sept','',[['Joue un as. Voyons ce que fait Vreni.','Pour cet exercice, il nous faut un as.'],['Vreni prend avec un 7. Mais le pli a commencé par un as, et c’est lui qui compte. Avec quoi reprends-tu le pli ?','Ça ne marche pas. Tu as commencé par un as, il te faut donc un autre as ou un 7.']],'Exactement ! La première carte détermine tout le pli. Tes deux as te rapportent 20 points.'],
+ ['En équipe','À quatre, je suis assis en face de toi et nous jouons ensemble. Regarde …',[['J’ai pris la carte de Vreni, le pli est à nous. Tu joues en dernier : ajoute des points !','C’est permis, mais ça ne nous rapporte rien. Ajoute une carte marquée « +10 ».']],'Merci ! Nos points s’additionnent : 10 pour nous. Passons à une partie d’essai.']]},
+it:{name:'Italiano',L:{11:'J',12:'Q',13:'K',14:'A'},C:{6:'il 6',7:'il 7',8:'l’8',9:'il 9',10:'il 10',11:'il fante',12:'la donna',13:'il re',14:'l’asso'},
+ N:{7:'sette',10:'dieci',11:'fante',12:'donna',13:'re',14:'asso'},S:['picche','cuori','quadri','fiori'],aria:'{c} di {s}',aPts:', 10 punti',aHit:', prende',aOk:', carta giusta',
+ lv:['Facile','Medio','Difficile'],diff:'Difficoltà',diffIs:'Difficoltà: {l}',slow:'Velocità: tranquilla',fast:'Velocità: rapida',lang:'Lingua',
+ you:'Tu',us:'Tu e Ueli',them:'Vreni e Beat',pts:'{n} punti',nopts:'nessun punto',win:'{w} vince la presa: {p}.',winM:'{w} vince la presa per voi: {p}.',win0:'Vinci la presa: {p}.',
+ think:'{w} sta pensando …',beaten:'{w} ha preso. Vuoi ribattere?',turn:'Tocca a {w} …',lead:'Inizi tu. Scegli una carta.',hit:'Prendi con {c} o 7, altrimenti scarta.',hit7:'Prendi con un 7, altrimenti scarta.',keep:'La presa è di {w}. Aggiungi punti!',
+ deck:'Mazzo, {n} carte',first:'{w} ha vinto e riceve la prima carta.',first0:'Hai vinto e ricevi la prima carta.',tap:'Tocca il mazzo. {w} riceve la prima carta.',tap0:'Tocca il mazzo. Ricevi la prima carta.',refill:'Dopo ogni presa si torna a quattro carte. ',
+ inT:'nella presa',lesson:'Lezione {n} di 7: {t}',done:'✓ fatto',prac:'Partita di prova con consigli',pracS:'Partita di prova',more:'Avanti',go:'Via',pass:'Lascia',
+ tPass:'Lascia la presa. Non ci sono punti, risparmia le tue carte.',tReply:'Ribatti con {c}, nella presa ci sono {n} punti.',tLead:'Gioca {c}. ',tMany:'Ne hai più di una e puoi ribattere.',tNone:'Al momento non hai di meglio.',tLow:'Senza punti rischi poco.',
+ tTake:'Prendi con {c}, nella presa ci sono {n} punti.',tTake0:'Prendi con {c}. Chi vince la presa inizia la prossima.',tDrop:'Scarta {c}. ',tDropP:'Purtroppo devi cedere dei punti.',tDropN:'Così Vreni non guadagna altri punti.',tLast:'Attenzione, l’ultima presa vale 10 punti in più! ',
+ won4:'Avete vinto!',won2:'Hai vinto!',lost4:'Vincono Vreni e Beat',lost2:'Vince Vreni',last:' (ultima presa)',tally:'Vittorie, livello {l}: {a} su {b}',
+ h:{tag:'Il gioco di carte in cui il sette può cambiare tutto.',go4:'In quattro a squadre<small>Tu e Ueli contro Vreni e Beat</small>',go2:'In due<small>Tu contro Vreni</small>',tut:'Tutorial',rulesB:'Regole',menu:'Menu',learnP:'Ueli ti mostra il gioco in sette brevi prese. Poi ti aspetta una partita di prova con consigli.',close:'Chiudi',askH:'Hai già giocato?',askP:'Se no, Ueli ti mostra le regole una presa alla volta.',askNo:'No, fammi vedere',askYes:'Sì, giochiamo',pause:'Pausa',cont:'Continua',quit:'Termina la partita',ok:'Ho capito',again:'Gioca ancora',home:'Schermata iniziale'},
+ R:['Come si gioca','Fai più punti degli altri. Si gioca con 36 carte, dal sei all’asso.','A squadre in quattro','Chi è seduto di fronte gioca insieme e i punti si sommano. Tu giochi con Ueli contro Vreni e Beat.','Difficoltà','Facile: gli avversari giocano spesso senza pensare. Medio: giocano bene. Difficile: ricordano le carte giocate e pianificano in anticipo. Non vedono mai le tue carte. Ueli gioca sempre a livello medio.','Punti','Ogni asso e ogni dieci vale 10, l’ultima presa vale altri 10. Il sette non vale nulla. In tutto ci sono 90 punti.','Prendere','Qualcuno gioca la prima carta, poi ciascuno degli altri mette una carta a scelta. Chi mette una carta dello stesso valore prende. I semi non contano.','Ribattere','Se l’altra squadra ha preso la carta con cui hai iniziato, puoi ribattere con una carta adatta. Poi tutti gli altri mettono ancora una carta. Se non puoi o non vuoi, la presa è finita.','Il sette','Prende qualsiasi carta. Ma è sempre la prima carta a decidere la presa: se un sette è su un asso, ribatti con un asso o con un sette. Se la prima carta è un sette, lo prende solo un altro sette. Il sette stesso non dà mai punti.','Ordinare le carte','Trascina una carta della tua mano su un’altra e le due si scambiano di posto. Puoi farlo anche mentre giocano gli altri.','Pescare','Dopo ogni presa tutti tornano a quattro carte, finché ce ne sono nel mazzo. Chi ha vinto la presa riceve sempre la prima carta e inizia la presa successiva.'],
+ X:[['Prendere','Ciao, sono Ueli! Vreni sta per iniziare …',[['Vreni ha giocato un 8. Con lo stesso valore prendi tu. Quale carta va bene?','Questa non prende. Ti serve lo stesso valore di Vreni, quindi un 8.']],'Presa! Conta solo il valore, il seme non ha importanza.'],
+ ['Scartare','A volte non puoi prendere …',[['Non hai nulla che vada sul re. Devi comunque mettere una carta. Scartane una senza punti.','Ferma! Questa carta vale 10 punti e andrebbero a Vreni. Scegline un’altra.']],'Ben fatto. Vreni vince la presa, ma le porta 0 punti.'],
+ ['I punti','',[['Solo gli assi e i dieci danno punti: 10 ciascuno. Gioca il tuo 10.','Questa non dà punti. Cerca la carta con il segno «+10».']],'Un asso non prende un 10! La presa resta a te: 10 + 10 = 20 punti.'],
+ ['Il sette','Ecco la carta magica …',[['Un asso! Tu non ne hai, ma hai un 7. Prende qualsiasi carta.','Questa non prende un asso. Scegli il 7 giallo.']],'Il 7 vale 0 punti, ma ti porta l’asso: 10 punti.'],
+ ['Ribattere','',[['Hai due 9, ottimo. Giocane uno.','Meglio giocare un 9, ne hai due.'],['Vreni ha preso con il suo 9. Dato che hai iniziato tu, puoi ribattere!','Con questa non puoi ribattere. Ti serve un altro 9.']],'Ripresa! Poi tutti mettono ancora una carta, e Vreni ti dà il suo 10.'],
+ ['Contro il sette','',[['Gioca un asso. Vediamo cosa fa Vreni.','Per questo esercizio ci serve un asso.'],['Vreni prende con un 7. Ma la prima carta era un asso, ed è quello che conta. Con cosa riprendi?','Così non va. Hai iniziato con un asso, quindi ti serve un altro asso o un 7.']],'Esatto! La prima carta decide tutta la presa. I tuoi due assi ti danno 20 punti.'],
+ ['In squadra','In quattro sono seduto di fronte a te e giochiamo insieme. Guarda …',[['Ho preso la carta di Vreni, la presa è nostra. Tu giochi per ultimo: aggiungi punti!','Si può, ma non ci porta nulla. Aggiungi una carta con «+10».']],'Grazie! I nostri punti si sommano: 10 per noi. Ora passiamo a una partita di prova.']]},
+hr:{name:'Hrvatski',L:{11:'J',12:'Q',13:'K',14:'A'},C:{6:'šesticu',7:'sedmicu',8:'osmicu',9:'devetku',10:'desetku',11:'dečka',12:'damu',13:'kralja',14:'asa'},
+ N:{6:'šestica',7:'sedmica',8:'osmica',9:'devetka',10:'desetka',11:'dečko',12:'dama',13:'kralj',14:'as'},S:['pik','herc','karo','tref'],aria:'{c} {s}',aPts:', 10 bodova',aHit:', nosi štih',aOk:', prava karta',
+ lv:['Lako','Srednje','Teško'],diff:'Težina',diffIs:'Težina: {l}',slow:'Brzina: opušteno',fast:'Brzina: brzo',lang:'Jezik',
+ you:'Ti',us:'Ti i Ueli',them:'Vreni i Beat',pts:'{n} bodova',nopts:'bez bodova',win:'{w} nosi štih: {p}.',winM:'{w} nosi štih za vas: {p}.',win0:'Nosiš štih: {p}.',
+ think:'{w} razmišlja …',beaten:'{w} preuzima štih. Uzvraćaš?',turn:'Na redu: {w} …',lead:'Ti započinješ. Odaberi kartu.',hit:'Uzmi kartom {c} ili 7, inače odbaci.',hit7:'Uzmi sedmicom, inače odbaci.',keep:'Štih drži {w}. Dodaj bodove!',
+ deck:'Špil, broj karata: {n}',first:'Štih nosi {w} i dobiva prvu kartu.',first0:'Štih je tvoj i dobivaš prvu kartu.',tap:'Dodirni špil. Prvu kartu dobiva {w}.',tap0:'Dodirni špil. Ti dobivaš prvu kartu.',refill:'Nakon svakog štiha svi vuku do četiri karte. ',
+ inT:'u štihu',lesson:'Lekcija {n} od 7: {t}',done:'✓ gotovo',prac:'Probna partija sa savjetima',pracS:'Probna partija',more:'Dalje',go:'Kreni',pass:'Prepusti',
+ tPass:'Prepusti štih. U njemu nema bodova, čuvaj karte.',tReply:'Uzvrati i baci {c}, u štihu je {n} bodova.',tLead:'Započni i baci {c}. ',tMany:'Imaš ih više pa možeš uzvratiti.',tNone:'Trenutačno nemaš ništa bolje.',tLow:'Bez bodova malo riskiraš.',
+ tTake:'Preuzmi štih i baci {c}, u štihu je {n} bodova.',tTake0:'Preuzmi štih i baci {c}. Tko nosi štih, započinje sljedeći.',tDrop:'Odbaci {c}. ',tDropP:'Nažalost, moraš dati bodove.',tDropN:'Tako Vreni ne dobiva dodatne bodove.',tLast:'Pazi, zadnji štih donosi 10 bodova više! ',
+ won4:'Pobijedili ste!',won2:'Pobjeda je tvoja!',lost4:'Pobjeđuju Vreni i Beat',lost2:'Pobjeđuje Vreni',last:' (zadnji štih)',tally:'Pobjede, razina {l}: {a} od {b}',
+ h:{tag:'Kartaška igra u kojoj sedmica može promijeniti sve.',go4:'Učetvero u timu<small>Ti i Ueli protiv Vreni i Beata</small>',go2:'Udvoje<small>Ti protiv Vreni</small>',tut:'Vodič',rulesB:'Pravila',menu:'Izbornik',learnP:'Ueli ti pokazuje igru u sedam kratkih štihova. Nakon toga slijedi probna partija sa savjetima.',close:'Zatvori',askH:'Znaš li već igrati?',askP:'Ako ne znaš, Ueli ti pokazuje pravila štih po štih.',askNo:'Ne, pokaži mi',askYes:'Da, igrajmo',pause:'Pauza',cont:'Nastavi',quit:'Završi igru',ok:'Razumijem',again:'Igraj ponovno',home:'Na početak'},
+ R:['Kako se igra','Skupi više bodova od ostalih. Igra se s 36 karata, od šestice do asa.','Timovi učetvero','Oni koji sjede jedno nasuprot drugome igraju zajedno i bodovi im se zbrajaju. Ti igraš s Uelijem protiv Vreni i Beata.','Težina','Lako: protivnici često igraju bez razmišljanja. Srednje: igraju solidno. Teško: pamte odigrane karte i planiraju unaprijed. Tvoje karte nikad ne vide. Ueli uvijek igra na srednjoj razini.','Bodovi','Svaki as i svaka desetka vrijede 10, a zadnji štih donosi još 10. Sedmica ne vrijedi ništa. Ukupno je u igri 90 bodova.','Uzimanje štiha','Netko baci prvu kartu, a zatim svatko od ostalih baci kartu po izboru. Tko baci kartu iste vrijednosti, preuzima štih. Boje nisu važne.','Uzvraćanje','Ako je drugi tim preuzeo štih koji si ti započeo ili započela, možeš uzvratiti odgovarajućom kartom. Tada svi ostali bacaju još jednu kartu. Ako ne možeš ili ne želiš, štih je gotov.','Sedmica','Uzima svaku kartu. Ali štih uvijek određuje prva karta: ako je sedmica na asu, uzvraćaš asom ili sedmicom. Ako je prva karta sedmica, uzima je samo druga sedmica. Sama sedmica nikad ne donosi bodove.','Slaganje karata','Povuci kartu u ruci na drugu i one mijenjaju mjesta. To možeš i dok drugi igraju.','Vučenje karata','Nakon svakog štiha svi vuku do četiri karte, dok ih ima u špilu. Tko je odnio štih, uvijek dobiva prvu kartu i započinje sljedeći štih.'],
+ X:[['Uzimanje štiha','Bok, ja sam Ueli! Vreni upravo započinje …',[['Vreni je bacila osmicu. Kartom iste vrijednosti preuzimaš štih. Koja karta odgovara?','Ta ne uzima. Treba ti ista vrijednost kao kod Vreni, dakle osmica.']],'Štih je tvoj! Važna je samo vrijednost, boja nije važna.'],
+ ['Odbacivanje','Ponekad ne možeš uzeti štih …',[['Nemaš ništa što odgovara kralju. Ipak moraš baciti kartu. Odbaci jednu bez bodova.','Stani! Ta karta vrijedi 10 bodova, a dobila bi ih Vreni. Uzmi drugu.']],'Bravo. Vreni nosi štih, ali joj donosi 0 bodova.'],
+ ['Bodovi','',[['Samo asovi i desetke donose bodove: po 10. Baci svoju desetku.','Ta ne donosi bodove. Potraži kartu s oznakom „+10”.']],'As ne uzima desetku! Štih ostaje tvoj: 10 + 10 = 20 bodova.'],
+ ['Sedmica','Sada dolazi čarobna karta …',[['As! Ti ga nemaš, ali imaš sedmicu. Ona uzima svaku kartu.','Ta ne uzima asa. Uzmi žutu sedmicu.']],'Sedmica vrijedi 0 bodova, ali ti donosi asa: 10 bodova.'],
+ ['Uzvraćanje','',[['Imaš dvije devetke, to je jako. Baci jednu.','Radije baci devetku, imaš dvije.'],['Vreni je uzela svojom devetkom. Ti započinješ ovaj štih, zato smiješ uzvratiti!','Time ne možeš uzvratiti. Opet ti treba devetka.']],'Štih je opet tvoj! Zatim svi bacaju još jednu kartu, a Vreni ti daje svoju desetku.'],
+ ['Protiv sedmice','',[['Baci asa. Da vidimo što će Vreni.','Za ovu vježbu treba nam as.'],['Vreni uzima sedmicom. Ali prva karta bio je as i on i dalje vrijedi. Čime vraćaš štih?','To ne ide. Prva karta bio je as, zato ti opet treba as ili sedmica.']],'Točno! Prva karta određuje cijeli štih. Tvoja dva asa donose ti 20 bodova.'],
+ ['U timu','Učetvero sjedim nasuprot tebi i igramo zajedno. Gledaj …',[['Vreni je započela, a ja sam preuzeo štih. Naš je! Ti igraš na kraju: dodaj bodove!','Može, ali nam ništa ne donosi. Dodaj kartu s oznakom „+10”.']],'Hvala! Bodovi nam se zbrajaju: 10 za nas. Sada slijedi probna partija.']]},
+en:{name:'English',L:{11:'J',12:'Q',13:'K',14:'A'},C:{6:'the 6',7:'the 7',8:'the 8',9:'the 9',10:'the 10',11:'the jack',12:'the queen',13:'the king',14:'the ace'},
+ N:{7:'seven',10:'ten',11:'jack',12:'queen',13:'king',14:'ace'},S:['spades','hearts','diamonds','clubs'],aria:'{c} of {s}',aPts:', 10 points',aHit:', takes the trick',aOk:', correct card',
+ lv:['Easy','Medium','Hard'],diff:'Difficulty',diffIs:'Difficulty: {l}',slow:'Speed: relaxed',fast:'Speed: fast',lang:'Language',
+ you:'You',us:'You & Ueli',pts:'{n} points',nopts:'no points',win:'{w} wins the trick: {p}.',winM:'{w} wins the trick for your team: {p}.',win0:'You win the trick: {p}.',
+ think:'{w} is thinking …',beaten:'{w} took it. Hit back?',turn:'{w} is playing …',lead:'You lead. Choose a card.',hit:'Take it with {c} or 7, or discard.',hit7:'Take it with a 7, or discard.',keep:'{w} holds the trick. Add points!',
+ deck:'Draw pile, {n} cards',first:'{w} won and gets the first card.',first0:'You won and get the first card.',tap:'Tap the pile. {w} gets the first card.',tap0:'Tap the pile. You get the first card.',refill:'After every trick, you both draw back up to four cards. ',
+ inT:'in the trick',lesson:'Lesson {n} of 7: {t}',done:'✓ done',prac:'Practice game with tips',pracS:'Practice game',more:'Next',go:'Play',pass:'Let it go',
+ tPass:'Let the trick go. There are no points in it, so save your cards.',tReply:'Hit back with {c}, there are {n} points in the trick.',tLead:'Lead {c}. ',tMany:'You have more than one, so you can hit back.',tNone:'You have nothing better right now.',tLow:'With no points, you risk little.',
+ tTake:'Take it with {c}, there are {n} points in the trick.',tTake0:'Take it with {c}. Whoever wins the trick leads next.',tDrop:'Discard {c}. ',tDropP:'Sadly, you have to give points away.',tDropN:'That way Vreni gets no extra points.',tLast:'Careful, the last trick is worth 10 extra points! ',
+ won4:'Your team wins!',won2:'You win!',lost4:'Vreni & Beat win',lost2:'Vreni wins',last:' (last trick)',tally:'Wins on {l}: {a} of {b}',
+ h:{tag:'The card game where a seven can change everything.',go4:'Four in teams<small>You and Ueli against Vreni and Beat</small>',go2:'Two players<small>You against Vreni</small>',tut:'Tutorial',rulesB:'Rules',menu:'Menu',learnP:'Ueli shows you the game in seven short tricks. After that comes a practice game with tips.',close:'Close',askH:'Played before?',askP:'If not, Ueli shows you the rules trick by trick.',askNo:'No, show me',askYes:'Yes, let’s play',pause:'Paused',cont:'Keep playing',quit:'End game',ok:'Got it',again:'Play again',home:'Back to start'},
+ R:['How to play','Score more points than everyone else. The game uses 36 cards, from six to ace.','Teams of two','Players sitting opposite each other are a team, and their points are added together. You play with Ueli against Vreni and Beat.','Difficulty','Easy: opponents often play without thinking. Medium: they play solidly. Hard: they remember played cards and plan ahead. They never see your cards. Ueli always plays at medium level.','Points','Every ace and every ten is worth 10, and the last trick adds another 10. Sevens are worth nothing. There are 90 points in total.','Taking a trick','One player leads a card, then each of the others plays any card they like. Whoever plays a card of the same rank takes the trick. Suits don’t matter.','Hitting back','If the other team took the card you led, you can hit back with a matching card. Everyone else then plays one more card. If you can’t or don’t want to, the trick is over.','The seven','It takes any card. But the first card always decides the trick: if a seven lands on an ace, you hit back with an ace or a seven. If a seven is led, only another seven takes it. The seven itself never scores points.','Sorting your cards','Drag a card in your hand onto another one and the two swap places. You can do this while others are playing, too.','Drawing','After every trick, everyone draws back up to four cards while the pile lasts. Whoever won the trick always gets the first card and leads the next trick.'],
+ X:[['Taking a trick','Hi, I’m Ueli! Vreni is about to lead …',[['Vreni played an 8. A card of the same rank takes it. Which card fits?','That one doesn’t take it. You need the same rank as Vreni, so an 8.']],'You took it! Only the rank counts, suits don’t matter.'],
+ ['Discarding','Sometimes you can’t take the trick …',[['Nothing in your hand matches the king. You still have to play a card. Discard one without points.','Stop! That card is worth 10 points, and Vreni would get them. Pick another one.']],'Well done. Vreni wins the trick, but it brings her 0 points.'],
+ ['Points','',[['Only aces and tens score points: 10 each. Lead your 10.','That one scores nothing. Look for the card marked “+10”.']],'An ace doesn’t take a 10! The trick stays yours: 10 + 10 = 20 points.'],
+ ['The seven','Here comes the magic card …',[['An ace! You don’t have one, but you have a 7. It takes any card.','That one doesn’t take an ace. Pick the yellow 7.']],'The 7 itself is worth 0 points, but it wins you the ace: 10 points.'],
+ ['Hitting back','',[['You have two 9s, that’s strong. Lead one of them.','Better lead a 9, you have two.'],['Vreni took it with her 9. Because you led, you may hit back!','You can’t hit back with that. You need another 9.']],'You got it back! Then everyone plays one more card, and Vreni gives you her 10.'],
+ ['Beating a seven','',[['Lead an ace. Let’s see what Vreni does.','We need an ace for this exercise.'],['Vreni takes it with a 7. But an ace was led, and that still counts. How do you win the trick back?','That doesn’t work. You led an ace, so you need another ace or a 7.']],'Exactly! The first card decides the whole trick. Your two aces bring you 20 points.'],
+ ['As a team','With four players, I sit opposite you and we play together. Watch …',[['I took Vreni’s card, so the trick is ours. You play last: add points!','You can do that, but it brings us nothing. Add a card marked “+10”.']],'Thanks! Our points count together: 10 for us. Now for a practice game.']]}
+};
+let lang='de';try{lang=localStorage.getItem('sepnitze-sprache')||(navigator.languages||[navigator.language]).map(l=>l.slice(0,2)).find(l=>TX[l])||'de'}catch{}
+if(!TX[lang])lang='de';
+const nb=s=>lang==='fr'?s.replace(/ ([!?:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'):s;
+const tx=(k,v={})=>nb(TX[lang][k]).replace(/\{(\w+)\}/g,(_,x)=>v[x]);
+const US=()=>tx('us'),THEM=()=>TX[lang].them||'Vreni & Beat',NAME=p=>p?NAMES[p]:tx('you');
+/*I18NEND*/
+const L=r=>TX[lang].L[r]||r,LONG=r=>TX[lang].N[r]||r;
 const PIP={6:[[36,42],[64,42],[36,75],[64,75],[36,108],[64,108]],8:[[36,38],[64,38],[50,56],[36,75],[64,75],[50,94],[36,112],[64,112]],9:[[36,36],[64,36],[36,62],[64,62],[50,75],[36,88],[64,88],[36,114],[64,114]],10:[[36,36],[64,36],[50,49],[36,62],[64,62],[36,88],[64,88],[50,101],[36,114],[64,114]]};
 const use=(s,x,y,w,f)=>`<use href="#s${s}" x="${x-w/2}" y="${y-w/2}" width="${w}" height="${w}"${f?` fill="${f}"`:''}/>`;
 const INK='#2e2d33',ACC='#c8343c',PAPER='#fff6e6',GOLD='#f6c51b',TON=['#7dbad6','#e0525a','#f2ac2e','#6aa66c'];
@@ -313,7 +414,7 @@ function back(){
 const inner=h=>h.match(/<svg[^>]*>([\s\S]*)<\/svg>/)[1],pan=(id,bg,a)=>$(id).innerHTML=`<svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="300" fill="${bg}"/>${a}</svg>`;
 /* liegende Karte: schräge Ebene, harter Schlagschatten */
 const lay=(art,x,y,k,rot,sh)=>`<g transform="translate(${x} ${y}) matrix(.92 .3 -.52 .78 0 0) scale(${k}) rotate(${rot})"><rect x="-38" y="-62" width="100" height="150" rx="9" fill="${sh}"/><g transform="translate(-50 -75)">${art}<rect x=".7" y=".7" width="98.600" height="148.600" rx="9" fill="none" stroke="${INK}" stroke-width="1.400"/></g></g>`;
-{
+function cover(){
   let q='';for(let y=-5;y<6;y++)for(let x=-6;x<7;x++)if((x+y)%2)q+=`<rect x="${x*74}" y="${y*74}" width="74" height="74" fill="#ad2833"/>`;
   pan('pA1',ACC,`<g transform="translate(150 150) matrix(.92 .3 -.52 .78 0 0)">${q}</g>`+lay(inner(card({r:13,s:1})),62,118,1.02,-14,'#5d1520')+lay(inner(card({r:7,s:0})),172,140,1.12,8,'#5d1520')+lay(inner(card({r:12,s:3})),262,232,1.02,-20,'#5d1520'));
   let st='';for(let i=0;i<12;i++)st+=`<g transform="translate(150 ${196-i*5}) matrix(.92 .3 -.52 .78 0 0) scale(1.35)"><rect x="-50" y="-75" width="100" height="150" rx="9" fill="${i%2?PAPER:'#c9b797'}" stroke="${INK}" stroke-width=".6"/></g>`;
@@ -326,19 +427,19 @@ const lay=(art,x,y,k,rot,sh)=>`<g transform="translate(${x} ${y}) matrix(.92 .3 
 }
 
 let G=null,timer=0,fresh=-1,first=0;
-const pt=n=>n?`${n} Punkte`:'keine Punkte';
+const pt=n=>n?tx('pts',{n}):tx('nopts');
 const fast=()=>speed==='schnell';
 let speed='gemütlich';try{speed=localStorage.getItem('sepnitze-tempo')||speed}catch{}
 const team=t=>G.pts.reduce((a,v,p)=>a+(p%2===t?v:0),0);
 const FACE=[['#e9b48e','#5b3420'],['#f3c9a5','#c9652b'],['#eebd96','#d9d2c8'],['#d9a077','#2b2020']];
 function face(p){const[a,h]=FACE[p];return`<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="${p%2?'#2f6f8f':'#fff1d6'}"/><path d="M6 42q2-11 14-11t14 11z" fill="${p%2?'#a9cfe0':'#f6c51b'}"/>${p===1?`<path d="M9 19Q9 6 20 6t11 13v11H9z" fill="${h}"/>`:''}<path d="M12 15h16v7q0 10-8 10t-8-10z" fill="${a}"/><path d="M11 18Q10 7 20 7t9 11q-4-1-6-5-4 4-12 5z" fill="${h}"/>${p===2?`<path d="M13 24q7-4 14 0-1 9-7 9t-7-9z" fill="${h}"/>`:''}<circle cx="17" cy="20" r="1.500"/><circle cx="23" cy="20" r="1.500"/><path d="M17 26q3 2.500 6 0" stroke="#8b2a2a" stroke-width="1.500" fill="none"/></svg>`}
 function text(){
-  const who=NAMES[G.turn],w=G.win,mate=G.n>2&&w===2;
-  if(G.phase==='sweep'){const p=sum(G.table)+(!G.hands[0].length&&!G.deck.length?10:0);return(w?`${NAMES[w]} holt den Stich`+(mate?' für euch':''):'Du holst den Stich')+`: ${pt(p)}.`}
-  if(G.phase==='reply')return G.turn?`${who} überlegt …`:`${NAMES[w]} hat gestochen. Erwidern?`;
-  if(G.turn)return`${who} ist dran …`;
-  if(!G.top)return'Du spielst aus. Wähle eine Karte.';
-  return foe(w,0)?`Stich mit ${led(G).r===7?'einer 7':L(led(G).r)+' oder 7'}, sonst abwerfen.`:`Der Stich gehört ${w?NAMES[w]:'dir'}. Gib Punkte dazu!`;
+  const w=G.win,who={w:NAME(G.turn)},win={w:NAME(w)};
+  if(G.phase==='sweep'){const p=pt(sum(G.table)+(!G.hands[0].length&&!G.deck.length?10:0));return tx(!w?'win0':G.n>2&&w===2?'winM':'win',{...win,p})}
+  if(G.phase==='reply')return G.turn?tx('think',who):tx('beaten',win);
+  if(G.turn)return tx('turn',who);
+  if(!G.top)return tx('lead');
+  return foe(w,0)?led(G).r===7?tx('hit7'):tx('hit',{c:L(led(G).r)}):tx('keep',win);
 }
 /*TUT*/
 const pts=c=>c.r===10||c.r===14;
@@ -370,31 +471,32 @@ function lesson(i){const l=LES[i];return{n:l.n,hands:l.h.map(h=>h.map(([r,s])=>(
 /*TUTEND*/
 let done=[];try{done=JSON.parse(localStorage.getItem('sepnitze-tut'))||[]}catch{}
 const known=()=>{try{localStorage.setItem('sepnitze-kennt','1')}catch{}};
-const AKK=r=>r===13?'den König':r===11?'den Bauern':r===12?'die Dame':r===14?'das Ass':'die '+r;
+const AKK=r=>TX[lang].C[r];
 const show=()=>{$('start').hidden=true;$('game').hidden=false};
 function teach(i){clearFly();clearTimeout(timer);known();for(const d of['learn','ask','opts','end'])$(d).close();show();G=lesson(i);next()}
-function openLearn(){$('list').innerHTML=LES.map((l,i)=>`<button data-l="${i}"><span>${i+1}. ${l.t}</span><span class="ok">${done.includes(i)?'✓ geschafft':''}</span></button>`).join('')+'<button data-l="p"><span>Übungspartie mit Tipps</span></button>';$('learn').showModal()}
+function openLearn(){$('list').innerHTML=LES.map((l,i)=>`<button data-l="${i}"><span>${i+1}. ${nb(l.t)}</span><span class="ok">${done.includes(i)?tx('done'):''}</span></button>`).join('')+`<button data-l="p"><span>${tx('prac')}</span></button>`;$('learn').showModal()}
 function tip(){
   if(G.tipAt!==G.table.length+'-'+G.deck.length+'-'+G.hands[0].length){G.tipAt=G.table.length+'-'+G.deck.length+'-'+G.hands[0].length;G.tip=ai(G,0)}
   const c=G.hands[0][G.tip],tp=sum(G.table);let t;
-  if(!c)t='Gib den Stich ab. Es liegen keine Punkte darin, spar deine Karten.';
-  else if(G.phase==='reply')t=`Erwidere und leg ${AKK(c.r)}, im Stich liegen ${tp} Punkte.`;
-  else if(!G.top)t=`Spiel ${AKK(c.r)} aus. `+(G.hands[0].filter(x=>x.r===c.r).length>1?'Davon hast du mehrere und kannst erwidern.':val(c)?'Du hast gerade nichts Besseres.':'Ohne Punkte riskierst du wenig.');
-  else if(beats(c,led(G)))t=`Stich und leg ${AKK(c.r)}`+(tp?`, im Stich liegen ${tp} Punkte.`:'. Wer den Stich holt, spielt als Nächstes aus.');
-  else t=`Wirf ${AKK(c.r)} ab. `+(val(c)?'Leider musst du Punkte hergeben.':'So bekommt Vreni keine Punkte dazu.');
-  if(!G.deck.length&&G.hands[0].length===1)t='Achtung, der letzte Stich zählt 10 Punkte extra! '+t;
+  const v=c&&{c:AKK(c.r),n:tp};
+  if(!c)t=tx('tPass');
+  else if(G.phase==='reply')t=tx('tReply',v);
+  else if(!G.top)t=tx('tLead',v)+tx(G.hands[0].filter(x=>x.r===c.r).length>1?'tMany':val(c)?'tNone':'tLow');
+  else if(beats(c,led(G)))t=tx(tp?'tTake':'tTake0',v);
+  else t=tx('tDrop',v)+tx(val(c)?'tDropP':'tDropN');
+  if(!G.deck.length&&G.hands[0].length===1)t=tx('tLast')+t;
   return t;
 }
 /* Aufnehmen: Karte wandert vom Stapel in die Hand und biegt sich beim Umdrehen */
 let flight=0,flying=false;
 /* Der Stapel ist ein festes Element: nur Zahl und Zustand ändern sich */
-function setDeck(n){const d=$('deck');if(!$('deckC').firstChild)$('deckC').innerHTML=back();d.classList.toggle('empty',!n);$('deckN').textContent=n||'';d.setAttribute('aria-label',`Stapel, ${n} Karten`)}
+function setDeck(n){const d=$('deck');if(!$('deckC').firstChild)$('deckC').innerHTML=back();d.classList.toggle('empty',!n);$('deckN').textContent=n||'';d.setAttribute('aria-label',tx('deck',{n}))}
 function syncDeck(){const d=$('deck');d.hidden=G.tut!=null;d.disabled=!G.pend||flying;d.classList.toggle('go',!!G.pend&&!flying);if(!flying)setDeck(G.deck.length+(G.pend||0)*G.n)}
 function clearFly(){drag=null;flight++;flying=false;document.querySelectorAll('.fly').forEach(e=>e.remove())}
 function flyer(html,w,h){const e=document.createElement('div');e.className='fly';e.style.width=w+'px';e.style.height=h+'px';e.innerHTML=html;document.body.append(e);return e}
 function pick(){
   if(!G?.pend||flying)return;
-  clearTimeout(timer);flying=true;const id=++flight,k=G.pend;$('deck').classList.remove('go');$('msg').querySelector('span').textContent=G.leader?`${NAMES[G.leader]} hat gewonnen und bekommt die erste Karte.`:'Du hast gewonnen und bekommst die erste Karte.';
+  clearTimeout(timer);flying=true;const id=++flight,k=G.pend;$('deck').classList.remove('go');$('msg').querySelector('span').textContent=tx(G.leader?'first':'first0',{w:NAME(G.leader)});
   const finish=()=>{if(id!==flight)return;clearFly();G.pend=0;$('opts').open?draw():next()};
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return finish();
   const from=$('deck').querySelector('.c').getBoundingClientRect(),N=10,dur=fast()?850:1700,gap=fast()?110:320,n=G.n,slot=(p,j)=>(j*n+(p-G.leader+n)%n)*gap;
@@ -427,7 +529,7 @@ function pick(){
 let drag=null,dragged=false;
 function drawHand(){
   const T=G.tut!=null,w=G.win,my=!G.pend&&G.turn===0&&(G.phase==='play'||G.phase==='reply'),S=T&&LES[G.tut].st[G.step],help=T&&my&&G.fail>1;
-  $('hand').innerHTML=G.hands[0].map((c,i,all)=>{if(i>=all.length-(G.pend||0))return'<div class="gap"></div>';const hit=T?help&&S.ok(c):my&&G.top&&foe(w,0)&&beats(c,led(G)),no=!T&&my&&G.phase==='reply'&&!hit;return`<button data-i="${i}" class="${!T&&G.tips&&my&&i===G.tip?'tip':hit?'hit':no?'no':''}" ${!my||no?'aria-disabled="true"':''} aria-label="${SUIT[c.s]} ${LONG(c.r)}${val(c)?', 10 Punkte':''}${hit?(T?', richtige Karte':', sticht'):''}">${card(c)}${val(c)?'<span class="plus">+10</span>':''}</button>`}).join('');
+  $('hand').innerHTML=G.hands[0].map((c,i,all)=>{if(i>=all.length-(G.pend||0))return'<div class="gap"></div>';const hit=T?help&&S.ok(c):my&&G.top&&foe(w,0)&&beats(c,led(G)),no=!T&&my&&G.phase==='reply'&&!hit;return`<button data-i="${i}" class="${!T&&G.tips&&my&&i===G.tip?'tip':hit?'hit':no?'no':''}" ${!my||no?'aria-disabled="true"':''} aria-label="${tx('aria',{s:TX[lang].S[c.s],c:LONG(c.r)})}${val(c)?tx('aPts'):''}${hit?tx(T?'aOk':'aHit'):''}">${card(c)}${val(c)?'<span class="plus">+10</span>':''}</button>`}).join('');
 }
 /* Karten in der Hand tauschen: ziehen, über eine andere Karte halten, loslassen */
 {
@@ -460,20 +562,20 @@ function drawHand(){
 function draw(){
   const T=G.tut!=null,co=T||G.tips;$('game').className='page'+(co?' coach':'');
   $('tut').hidden=!T;document.querySelectorAll('.score').forEach(e=>e.hidden=T);
-  if(T)$('tut').innerHTML=`Lektion ${G.tut+1} von 7: ${LES[G.tut].t}<div>${LES.map((_,i)=>`<i class="${i<G.tut||i===G.tut&&G.phase==='sweep'?'ok':''}"></i>`).join('')}</div>`;
+  if(T)$('tut').innerHTML=`${tx('lesson',{n:G.tut+1,t:nb(LES[G.tut].t)})}<div>${LES.map((_,i)=>`<i class="${i<G.tut||i===G.tut&&G.phase==='sweep'?'ok':''}"></i>`).join('')}</div>`;
   const live=!G.pend&&(G.phase==='play'||G.phase==='reply'),my=G.turn===0&&live,four=G.n>2;
-  $('nA').textContent=four?'Du & Ueli':'Du';$('nB').textContent=four?'Vreni & Beat':'Vreni';
+  $('nA').textContent=four?US():tx('you');$('nB').textContent=four?THEM():'Vreni';
   $('pA').textContent=team(0);$('pB').textContent=team(1);
   const w=G.win,spot=four?['b','l','t','r']:['b','t'],dir={b:['0','110%'],t:['0','-110%'],l:['-110%','0'],r:['110%','0']}[spot[w]];
   const F=$('felt');F.className=(four?'':'two ')+(G.phase==='sweep'&&!T?'sweep':'');
   F.style.setProperty('--tx',dir[0]);F.style.setProperty('--ty',dir[1]);F.style.setProperty('--wait',fast()?'.7s':'1.1s');
   F.innerHTML=G.hands.map((h,p)=>{const cs=G.table.map((x,i)=>({...x,i})).filter(x=>x.p===p);
     return`<div style="grid-area:${spot[p]}">${p?`<div class="seat ${p%2?'':'us'} ${live&&G.turn===p?'on':''}">${face(p)}<span>${NAMES[p]}<span class="mini">${'<i></i>'.repeat(h.length)}</span></span></div>`:''}<div class="cards">${cs.map(x=>card(x.c,(G.top&&w===p&&x.c.r===G.top.r&&x.c.s===G.top.s?'top '+(p%2?'':'us '):'')+(x.i===fresh?'new':''))).join('')||'<div class="slot"></div>'}</div></div>`}).join('')
-    +`<div class="mid"><span class="num">${sum(G.table)}</span>im Stich</div>`;
+    +`<div class="mid"><span class="num">${sum(G.table)}</span>${tx('inT')}</div>`;
   const S=T&&LES[G.tut].st[G.step],help=T&&my&&G.fail>1;
   $('msg').className=(my||G.pend?'my':'')+(T&&my&&G.fail?' bad':'');
-  const say=T?(G.phase==='sweep'?LES[G.tut].end:my?(G.fail?S.no:S.say):G.table.length&&!LES[G.tut].pre?'Vreni überlegt …':LES[G.tut].pre):G.pend?(G.tips?'Nach jedem Stich füllt ihr auf vier Karten auf. ':'')+(flying?'':`Tippe auf den Stapel. ${G.leader?NAMES[G.leader]+' bekommt':'Du bekommst'} die erste Karte.`):G.tips&&my?tip():text();
-  $('msg').innerHTML=`${co?face(2):''}<span>${say}</span>${T&&G.phase==='sweep'?`<button class="btn" id="more">${G.tut<6?'Weiter':'Los'}</button>`:''}${!T&&my&&G.phase==='reply'?'<button class="btn" id="pass">Abgeben</button>':''}`;
+  const say=T?(G.phase==='sweep'?LES[G.tut].end:my?(G.fail?S.no:S.say):G.table.length&&!LES[G.tut].pre?tx('think',{w:'Vreni'}):LES[G.tut].pre):G.pend?(G.tips?tx('refill'):'')+(flying?'':tx(G.leader?'tap':'tap0',{w:NAME(G.leader)})):G.tips&&my?tip():text();
+  $('msg').innerHTML=`${co?face(2):''}<span>${T?nb(say):say}</span>${T&&G.phase==='sweep'?`<button class="btn" id="more">${tx(G.tut<6?'more':'go')}</button>`:''}${!T&&my&&G.phase==='reply'?`<button class="btn" id="pass">${tx('pass')}</button>`:''}`;
   syncDeck();
   if(drag&&(!drag.on||G.pend))drag=null;
   if(!drag)drawHand();
@@ -496,12 +598,12 @@ $('deck').onclick=pick;
 function leave(){clearFly();clearTimeout(timer);G=null;$('end').close();$('game').hidden=true;$('start').hidden=false}
 function over(){
   const a=team(0),b=team(1),won=a>b,four=G.n>2;
-  $('endT').textContent=won?(four?'Ihr gewinnt!':'Du gewinnst!'):four?'Vreni & Beat gewinnen':'Vreni gewinnt';
-  $('endR').innerHTML=[[four?'Du & Ueli':'Du',a,0],[four?'Vreni & Beat':'Vreni',b,1]].sort((x,y)=>y[1]-x[1]).map(x=>`<div class="res"><span>${x[0]}${x[2]===G.last%2?' (letzter Stich)':''}</span><span class="num">${x[1]}</span></div>`).join('');
+  $('endT').textContent=tx((won?'won':'lost')+(four?4:2));
+  $('endR').innerHTML=[[four?US():tx('you'),a,0],[four?THEM():'Vreni',b,1]].sort((x,y)=>y[1]-x[1]).map(x=>`<div class="res"><span>${x[0]}${x[2]===G.last%2?tx('last'):''}</span><span class="num">${x[1]}</span></div>`).join('');
   let t={g:0,w:0};try{t=JSON.parse(localStorage.getItem('sepnitze'))||t}catch{}
   const v=G.lvl??1;t.l=t.l||[{g:0,w:0},{g:t.g,w:t.w},{g:0,w:0}];
   if(!G.done){t.g++;t.l[v].g++;if(won){t.w++;t.l[v].w++}G.done=true;try{localStorage.setItem('sepnitze',JSON.stringify(t))}catch{}}
-  $('tally').textContent=`Siege auf Stufe ${LV[v]}: ${t.l[v].w} von ${t.l[v].g}`;
+  $('tally').textContent=tx('tally',{l:TX[lang].lv[v],a:t.l[v].w,b:t.l[v].g});
   if(!$('end').open)$('end').showModal();
 }
 $('hand').onclick=e=>{const b=e.target.closest('button');if(dragged||!b||b.getAttribute('aria-disabled')||!G||G.turn||G.pend)return;
@@ -514,16 +616,32 @@ $('learnB').onclick=openLearn;$('learnX').onclick=()=>$('learn').close();$('lear
 $('learn').onclose=()=>{if(G&&!$('game').hidden)next()};
 $('list').onclick=e=>{const b=e.target.closest('button');if(b)b.dataset.l==='p'?begin(2,true):teach(+b.dataset.l)};$('again').onclick=()=>begin(G.n);
 $('home').onclick=leave;$('quit').onclick=()=>{$('opts').close();leave()};
-const LV=['Einfach','Mittel','Schwer'];let lvl=1;try{const v=localStorage.getItem('sepnitze-stufe');if(LV[v])lvl=+v}catch{}
-const levels=()=>document.querySelectorAll('.lv').forEach(e=>e.innerHTML=LV.map((t,i)=>`<button data-v="${i}" aria-pressed="${i===lvl}">${t}</button>`).join(''));levels();
+let lvl=1;try{const v=localStorage.getItem('sepnitze-stufe');if(TX.de.lv[v])lvl=+v}catch{}
+const levels=()=>document.querySelectorAll('.lv').forEach(e=>e.innerHTML=TX[lang].lv.map((t,i)=>`<button data-v="${i}" aria-pressed="${i===lvl}">${t}</button>`).join(''));
 document.querySelectorAll('.lv').forEach(e=>e.onclick=x=>{const b=x.target.closest('button');if(!b)return;lvl=+b.dataset.v;try{localStorage.setItem('sepnitze-stufe',lvl)}catch{}levels();e.children[lvl].focus()});
-const label=()=>$('speed').textContent=`Tempo: ${speed}`;label();
-$('menu').onclick=()=>{clearTimeout(timer);$('now').textContent=G.tut!=null?'Tutorial':G.tips?'Übungspartie':`Schwierigkeit: ${LV[G.lvl??1]}`;$('opts').showModal()};
+/* Sprache anwenden: deutsche Texte einmal sichern, dann überall ersetzen */
+TX.de.h={};TX.de.R=[];document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;if(/^R\d/.test(k))TX.de.R[+k.slice(1)]=e.innerHTML;else TX.de.h[k]=e.innerHTML});
+TX.de.X=LES.map(l=>[l.t,l.pre,l.st.map(x=>[x.say,x.no]),l.end]);
+function setLang(v){
+  lang=v;const t=TX[v];document.documentElement.lang=v;
+  document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.innerHTML=nb(/^R\d/.test(k)?t.R[+k.slice(1)]:t.h[k])});
+  LES.forEach((l,i)=>{const x=t.X[i];l.t=x[0];l.pre=x[1];l.end=x[3];l.st.forEach((q,k)=>{q.say=x[2][k][0];q.no=x[2][k][1]})});
+  document.querySelectorAll('.lv').forEach(e=>e.setAttribute('aria-label',tx('diff')));
+  document.querySelectorAll('.lk .lang').forEach(e=>e.textContent=t.name);document.querySelectorAll('#opts .lang').forEach(e=>e.textContent=nb(`${tx('lang')}${v==='fr'?' ':''}: ${t.name}`));
+  $('langT').textContent=tx('lang');$('langs').innerHTML=Object.keys(TX).map(k=>`<button lang="${k}" data-v="${k}" aria-pressed="${k===v}">${TX[k].name}</button>`).join('');
+  levels();label();cover();if(G)now();
+}
+document.querySelectorAll('.lang').forEach(e=>e.onclick=()=>$('tongue').showModal());
+$('langs').onclick=e=>{const b=e.target.closest('button');if(!b)return;setLang(b.dataset.v);try{localStorage.setItem('sepnitze-sprache',lang)}catch{}$('tongue').close()};
+const now=()=>$('now').textContent=G.tut!=null?nb(TX[lang].h.tut):G.tips?tx('pracS'):tx('diffIs',{l:TX[lang].lv[G.lvl??1]});
+const label=()=>$('speed').textContent=tx(fast()?'fast':'slow');
+$('menu').onclick=()=>{clearTimeout(timer);now();$('opts').showModal()};
 $('cont').onclick=()=>$('opts').close();$('opts').onclose=()=>{if(G&&!$('rules').open&&!$('learn').open)next()};
 $('rules').onclose=()=>{if(G)next()};
 $('speed').onclick=()=>{speed=fast()?'gemütlich':'schnell';label();try{localStorage.setItem('sepnitze-tempo',speed)}catch{}};
 $('end').oncancel=e=>e.preventDefault();
 $('rules1').onclick=()=>$('rules').showModal();$('rules2').onclick=()=>{$('rules').showModal();$('opts').close()};$('closeRules').onclick=()=>$('rules').close();
+setLang(lang);
 const hot=window.claude?.hot,boot=d=>{if(d?.G){G=d.G;first=d.first||0;$('start').hidden=true;$('game').hidden=false;next()}};
 hot?.snapshot?.(()=>({G,first}));
 hot?.ready?hot.ready(boot):boot(hot?.data);

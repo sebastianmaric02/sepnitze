@@ -4,4 +4,6 @@ Das Kartenspiel mit der magischen Sieben, direkt im Browser spielbar: zu zweit o
 
 **Spielen:** https://sebastianmaric02.github.io/sepnitze/
 
+Sprachen: Deutsch, Français, Italiano, Hrvatski, English.
+
 Das ganze Spiel steckt in `index.html`.
