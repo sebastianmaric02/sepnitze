@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sepnitze Kartenspiel</title>
-<meta name="description" content="Sepnitze: das Kartenspiel mit der magischen Sieben. Zu zweit oder zu viert im Team gegen den Computer, mit Tutorial.">
+<meta name="description" content="Sepnitze: das Kartenspiel mit der magischen Sieben. Zu zweit oder zu viert im Team gegen den Computer, mit Tutorial und drei Schwierigkeitsgraden.">
 <meta name="theme-color" content="#2f7a94">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Shrikhand&family=Barlow:wght@500;700;800&display=swap">
@@ -118,7 +118,7 @@ button:focus-visible{outline-color:var(--blk)}#menu:focus-visible{outline-color:
 .face .c{position:absolute;top:0;box-shadow:none;outline:1px solid #1c1a1e40;outline-offset:-1px}
 .face i{position:absolute;inset:0;background:#000;opacity:0}
 
-#start{height:100%;min-height:560px;max-width:760px;margin:auto;display:grid;grid-template:"a a a a b b" minmax(0,1.25fr) "t t t t t t" auto "c c d d e e" minmax(0,1fr) "x x x y y y" auto "l l l l l l" auto/1fr 1fr 1fr 1fr 1fr 1fr;gap:7px;align-items:stretch;justify-content:stretch;text-align:left;padding-block:11px max(12px,env(safe-area-inset-bottom,0px));padding-left:max(10px,env(safe-area-inset-left,0px));padding-right:max(10px,env(safe-area-inset-right,0px))}
+#start{height:100%;min-height:560px;max-width:760px;margin:auto;display:grid;grid-template:"a a a a b b" minmax(0,1.25fr) "t t t t t t" auto "c c d d e e" minmax(0,1fr) "v v v v v v" auto "x x x y y y" auto "l l l l l l" auto/1fr 1fr 1fr 1fr 1fr 1fr;gap:7px;align-items:stretch;justify-content:stretch;text-align:left;padding-block:11px max(12px,env(safe-area-inset-bottom,0px));padding-left:max(10px,env(safe-area-inset-left,0px));padding-right:max(10px,env(safe-area-inset-right,0px))}
 .pan{overflow:hidden;position:relative}.pan svg{position:absolute;inset:0;height:100%}
 #pA1{grid-area:a}#pB1{grid-area:b}#pC1{grid-area:c}#pD1{grid-area:d}#pE1{grid-area:e}
 .ttl{grid-area:t;text-align:center;border:2px solid var(--blk);outline:2px solid var(--rim);outline-offset:-7px;padding:12px 16px 14px;background:#fff6e6}
@@ -152,6 +152,11 @@ html{background:#2f7a94}body{background-color:transparent}
 .lk{gap:13px}.lk .link{flex:1;background:var(--card);box-shadow:0 0 0 3px var(--card);min-height:44px}
 .score,#menu,#tut{box-shadow:3px 3px 0 #1b5266}#board{filter:none}#felt{box-shadow:8px 8px 0 #1b5266}
 
+.lv{grid-area:v;display:flex;gap:4px;background:var(--card);box-shadow:0 0 0 3px var(--card)}
+.lv button{flex:1;min-height:44px;border-radius:0;color:var(--blk)}
+.lv button[aria-pressed=true]{background:var(--rim);box-shadow:inset 0 0 0 2px var(--blk)}
+dialog .lv{background:var(--bg);box-shadow:0 0 0 3px var(--bg)}
+
 /* Brettspiele in den freien Ecken des Tischs */
 #felt{--bz:clamp(112px,20vw,190px);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%237c4a16%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%23b9762c%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23e2a550%22/%3E%3Cg fill=%22none%22 stroke=%22%232e2d33%22 stroke-width=%223%22%3E%3Crect x=%22-50%22 y=%22-50%22 width=%22100%22 height=%22100%22/%3E%3Crect x=%22-33%22 y=%22-33%22 width=%2266%22 height=%2266%22/%3E%3Crect x=%22-16%22 y=%22-16%22 width=%2232%22 height=%2232%22/%3E%3Cpath d=%22M0-50v34M0 50V16M-50 0h34M50 0H16%22/%3E%3C/g%3E%3Cellipse cx=%22-47%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%22-50%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%22-51%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-51%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%223%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%220%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%22-1%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-1%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2253%22 cy=%22-46%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2250%22 cy=%22-50%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%2249%22 cy=%22-52%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%2249%22 cy=%22-52%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2219%22 cy=%2220%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23c9b28a%22/%3E%3Ccircle cx=%2215%22 cy=%2214%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%2215%22 cy=%2214%22 r=%224.5%22 fill=%22none%22 stroke=%22%23c9b28a%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%22-30%22 cy=%224%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%22-33%22 cy=%220%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%22-34%22 cy=%22-2%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%22-34%22 cy=%22-2%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%2253%22 cy=%2254%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%2249%22 cy=%2248%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%2249%22 cy=%2248%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3Cellipse cx=%223%22 cy=%2237%22 rx=%229%22 ry=%229%22 fill=%22%2300000055%22/%3E%3Ccircle cx=%220%22 cy=%2233%22 r=%229%22 fill=%22%231f1e23%22/%3E%3Ccircle cx=%22-1%22 cy=%2231%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Ccircle cx=%22-1%22 cy=%2231%22 r=%224.5%22 fill=%22none%22 stroke=%22%231f1e23%22 stroke-width=%221.300%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") -10px -8px/var(--bz) auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%235b2e14%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%238a4a22%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23fff6e6%22/%3E%3Cg fill=%22%232e2d33%22%3E%3Cpath d=%22M-60 -45h15v15h-15z%22/%3E%3Cpath d=%22M-60 -15h15v15h-15z%22/%3E%3Cpath d=%22M-60 15h15v15h-15z%22/%3E%3Cpath d=%22M-60 45h15v15h-15z%22/%3E%3Cpath d=%22M-45 -60h15v15h-15z%22/%3E%3Cpath d=%22M-45 -30h15v15h-15z%22/%3E%3Cpath d=%22M-45 0h15v15h-15z%22/%3E%3Cpath d=%22M-45 30h15v15h-15z%22/%3E%3Cpath d=%22M-30 -45h15v15h-15z%22/%3E%3Cpath d=%22M-30 -15h15v15h-15z%22/%3E%3Cpath d=%22M-30 15h15v15h-15z%22/%3E%3Cpath d=%22M-30 45h15v15h-15z%22/%3E%3Cpath d=%22M-15 -60h15v15h-15z%22/%3E%3Cpath d=%22M-15 -30h15v15h-15z%22/%3E%3Cpath d=%22M-15 0h15v15h-15z%22/%3E%3Cpath d=%22M-15 30h15v15h-15z%22/%3E%3Cpath d=%22M0 -45h15v15h-15z%22/%3E%3Cpath d=%22M0 -15h15v15h-15z%22/%3E%3Cpath d=%22M0 15h15v15h-15z%22/%3E%3Cpath d=%22M0 45h15v15h-15z%22/%3E%3Cpath d=%22M15 -60h15v15h-15z%22/%3E%3Cpath d=%22M15 -30h15v15h-15z%22/%3E%3Cpath d=%22M15 0h15v15h-15z%22/%3E%3Cpath d=%22M15 30h15v15h-15z%22/%3E%3Cpath d=%22M30 -45h15v15h-15z%22/%3E%3Cpath d=%22M30 -15h15v15h-15z%22/%3E%3Cpath d=%22M30 15h15v15h-15z%22/%3E%3Cpath d=%22M30 45h15v15h-15z%22/%3E%3Cpath d=%22M45 -60h15v15h-15z%22/%3E%3Cpath d=%22M45 -30h15v15h-15z%22/%3E%3Cpath d=%22M45 0h15v15h-15z%22/%3E%3Cpath d=%22M45 30h15v15h-15z%22/%3E%3C/g%3E%3C/g%3E%3Cg transform=%22translate(-34 -14) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23cbb48f%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23cbb48f%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23cbb48f%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23cbb48f%22/%3E%3C/g%3E%3Cg transform=%22translate(8 6) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%232e2d33%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%234b4a54%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%232e2d33%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%232e2d33%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%234b4a54%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%232e2d33%22/%3E%3C/g%3E%3Cg transform=%22translate(4 46) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23cbb48f%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23cbb48f%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23cbb48f%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23fff6e6%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23cbb48f%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") right -10px top -6px/var(--bz) auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22170%22 viewBox=%22-108 -88 226 192%22%3E%3Cg transform=%22translate(0 0) scale(1)%22%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Cpath d=%22M-70-70 70-70 104-44V96H-36L-70 70z%22 fill=%22%236d1a24%22/%3E%3C/g%3E%3Cg transform=%22translate(0 9) matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%23235a77%22/%3E%3C/g%3E%3Cg transform=%22matrix(.92 .3 -.52 .78 0 0) rotate(0)%22%3E%3Crect x=%22-70%22 y=%22-70%22 width=%22140%22 height=%22140%22 rx=%225%22 fill=%22%233f8bb0%22/%3E%3Crect x=%22-62%22 y=%22-62%22 width=%22124%22 height=%22124%22 fill=%22%23f7ead9%22/%3E%3Crect x=%22-58%22 y=%22-58%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%23c8343c%22/%3E%3Ccircle cx=%22-38%22 cy=%22-38%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%2218%22 y=%22-58%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%23f6c51b%22/%3E%3Ccircle cx=%2238%22 cy=%22-38%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%2218%22 y=%2218%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%234f8f63%22/%3E%3Ccircle cx=%2238%22 cy=%2238%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Crect x=%22-58%22 y=%2218%22 width=%2240%22 height=%2240%22 rx=%226%22 fill=%22%233f8bb0%22/%3E%3Ccircle cx=%22-38%22 cy=%2238%22 r=%2213%22 fill=%22%23fff6e6%22/%3E%3Ccircle cx=%22-54%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-41%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-28%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2228%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2241%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2254%22 cy=%22-7%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-54%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-41%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-28%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2228%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2241%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%2254%22 cy=%227%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-54%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-41%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%22-28%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2228%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2241%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%22-7%22 cy=%2254%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-54%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-41%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%22-28%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2228%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2241%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Ccircle cx=%227%22 cy=%2254%22 r=%225%22 fill=%22%23fff%22 stroke=%22%232e2d33%22 stroke-width=%221.200%22/%3E%3Cpath d=%22M0-14 14 0 0 14-14 0z%22 fill=%22%232e2d33%22/%3E%3C/g%3E%3Cg transform=%22translate(-16 -26) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%238f1f2b%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23e0525a%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%238f1f2b%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%238f1f2b%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23e0525a%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%238f1f2b%22/%3E%3C/g%3E%3Cg transform=%22translate(38 -8) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23b98b1c%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%23f6c51b%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23b98b1c%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23b98b1c%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%23f6c51b%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23b98b1c%22/%3E%3C/g%3E%3Cg transform=%22translate(-4 36) scale(1)%22%3E%3Cpath d=%22M-6 6 26 24 42 18 10-2z%22 fill=%22%2300000066%22/%3E%3Cellipse cy=%224%22 rx=%2212%22 ry=%226%22 fill=%22%23336b45%22/%3E%3Cpath d=%22M-12 2Q-5-2-5-20H5Q5-2 12 2A12 6 0 0 1-12 2z%22 fill=%22%235fa873%22/%3E%3Cpath d=%22M1-20h4Q5-2 12 2 9 7 3 8 6-4 1-20z%22 fill=%22%23336b45%22/%3E%3Cellipse cy=%22-20%22 rx=%228%22 ry=%223.500%22 fill=%22%23336b45%22/%3E%3Ccircle cy=%22-28%22 r=%229%22 fill=%22%235fa873%22/%3E%3Cpath d=%22M3-36.500a9 9 0 0 1 0 17 14 14 0 0 0 0-17z%22 fill=%22%23336b45%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") -10px calc(100% + 12px)/var(--bz) auto no-repeat,repeating-conic-gradient(#c8343c 0 25%,#b32b36 0 50%) 0 0/92px 92px}
 </style>
@@ -169,6 +174,7 @@ html{background:#2f7a94}body{background-color:transparent}
   <div class="pan" id="pA1"></div><div class="pan" id="pB1"></div>
   <div class="ttl"><div class="suits" id="suits"></div><h1>Sepnitze</h1><p>Das Kartenspiel, bei dem die Sieben alles verändern kann.</p></div>
   <div class="pan" id="pC1"></div><div class="pan" id="pD1"></div><div class="pan" id="pE1"></div>
+  <div class="lv" role="group" aria-label="Schwierigkeit"></div>
   <button class="big r" id="go4">Zu viert im Team<small>Du und Ueli gegen Vreni und Beat</small></button><button class="big b" id="go2">Zu zweit<small>Du gegen Vreni</small></button>
   <div class="lk"><button class="link" id="learnB">Tutorial</button><button class="link" id="rules1">Spielregeln</button></div>
 </main>
@@ -182,11 +188,12 @@ html{background:#2f7a94}body{background-color:transparent}
 
 <dialog id="learn"><h2>Tutorial</h2><p>Ueli zeigt dir das Spiel in sieben kurzen Stichen. Danach folgt eine Übungspartie mit Tipps.</p><div id="list"></div><div class="row"><button class="link" id="learnX">Schliessen</button></div></dialog>
 <dialog id="ask"><h2>Schon mal gespielt?</h2><p>Falls nicht, zeigt dir Ueli die Regeln Stich für Stich.</p><div class="row"><button class="btn two" id="askNo">Nein, zeig es mir</button><button class="btn" id="askYes">Ja, losspielen</button></div></dialog>
-<dialog id="opts"><h2>Pause</h2><div class="row"><button class="btn two" id="cont">Weiterspielen</button><button class="btn" id="speed"></button><button class="btn" id="learn2">Tutorial</button><button class="btn" id="rules2">Spielregeln</button><button class="btn" id="quit">Spiel beenden</button></div></dialog>
+<dialog id="opts"><h2>Pause</h2><p id="now"></p><div class="row"><button class="btn two" id="cont">Weiterspielen</button><button class="btn" id="speed"></button><button class="btn" id="learn2">Tutorial</button><button class="btn" id="rules2">Spielregeln</button><button class="btn" id="quit">Spiel beenden</button></div></dialog>
 <dialog id="rules">
   <h2>So wird gespielt</h2>
   <p>Sammle mehr Punkte als alle anderen. Gespielt wird mit 36 Karten, von der Sechs bis zum Ass.</p>
   <h3>Teams zu viert</h3><p>Wer sich gegenübersitzt, spielt zusammen, und die Punkte werden gemeinsam gezählt. Du spielst mit Ueli gegen Vreni und Beat.</p>
+  <h3>Schwierigkeit</h3><p>Einfach: Die Gegner legen oft unüberlegt. Mittel: Sie spielen solide. Schwer: Sie merken sich gespielte Karten und planen voraus. Deine Karten sehen sie nie. Ueli spielt immer auf mittlerer Stufe.</p>
   <h3>Punkte</h3><p>Jedes Ass und jede Zehn zählt 10, der letzte Stich nochmals 10. Die Sieben zählt nichts. Insgesamt sind 90 Punkte im Spiel.</p>
   <h3>Stechen</h3><p>Jemand spielt eine Karte aus, danach legen die anderen je eine beliebige Karte. Wer dieselbe Kartenhöhe legt, übernimmt den Stich. Farben spielen keine Rolle.</p>
   <h3>Erwidern</h3><p>Hat das andere Team deine ausgespielte Karte gestochen, kannst du mit einer passenden Karte erwidern. Dann legen alle anderen nochmals eine Karte. Kannst oder willst du nicht, ist der Stich vorbei.</p>
@@ -195,7 +202,7 @@ html{background:#2f7a94}body{background-color:transparent}
   <h3>Nachziehen</h3><p>Nach jedem Stich ziehen alle wieder auf vier Karten auf, solange der Stapel reicht. Wer den Stich gewonnen hat, bekommt immer die erste Karte und spielt als Nächstes aus.</p>
   <div class="row"><button class="btn two" id="closeRules">Verstanden</button></div>
 </dialog>
-<dialog id="end"><h2 id="endT"></h2><div id="endR"></div><p id="tally" style="margin-top:12px"></p><div class="row"><button class="btn two" id="again">Nochmals spielen</button><button class="link" id="home">Zum Start</button></div></dialog>
+<dialog id="end"><h2 id="endT"></h2><div id="endR"></div><p id="tally" style="margin-top:12px"></p><div class="lv" role="group" aria-label="Schwierigkeit"></div><div class="row"><button class="btn two" id="again">Nochmals spielen</button><button class="link" id="home">Zum Start</button></div></dialog>
 
 <script>
 {
@@ -215,7 +222,7 @@ const can=(G,p)=>G.hands[p].some(c=>beats(c,led(G)));
 function play(G,p,i){
   const c=G.hands[p].splice(i,1)[0];
   if(!G.top||beats(c,led(G))){G.win=p;G.top=c}
-  G.table.push({p,c});G.turn=(p+1)%G.n;G.phase='play';
+  G.table.push({p,c});(G.seen||=[]).push(c);G.turn=(p+1)%G.n;G.phase='play';
   if(G.turn===G.leader)G.phase=foe(G.win,G.leader)&&can(G,G.leader)?'reply':'sweep';
 }
 function collect(G){
@@ -237,6 +244,35 @@ function ai(G,p){
   if(tp&&sev)return best(c=>c.r===7,()=>0);
   return best(()=>1,c=>c.r===7?10:val(c)?20:3+2*same(c));
 }
+/* Einfach: spielt oft irgendeine Karte */
+function weak(G,p){
+  if(Math.random()>.6)return ai(G,p);
+  if(G.phase==='reply')return -1;
+  return Math.floor(Math.random()*G.hands[p].length);
+}
+/* Schwer: merkt sich gespielte Karten und spielt mögliche Verläufe durch. Fremde Handkarten kennt er nicht. */
+function smart(G,p,N=120){
+  const h=G.hands[p],reply=G.phase==='reply',opt=[],used={};
+  h.forEach((c,i)=>{if(!used[c.r]&&(!reply||beats(c,led(G)))){used[c.r]=1;opt.push(i)}});
+  if(reply)opt.push(-1);
+  if(opt.length<2)return opt[0];
+  const gone=new Set([...(G.seen||[]),...h].map(c=>c.r*4+c.s)),rest=[];
+  for(let r=6;r<15;r++)for(let k=0;k<4;k++)if(!gone.has(r*4+k))rest.push({r,s:k});
+  const score=opt.map(()=>0);
+  for(let t=0;t<N;t++){
+    for(let i=rest.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]]}
+    let at=0;const hands=G.hands.map((x,q)=>q===p?x:rest.slice(at,at+=x.length)),deck=rest.slice(at);
+    opt.forEach((o,k)=>{
+      const S={n:G.n,hands:hands.map(x=>x.slice()),deck:deck.slice(),table:G.table.slice(),leader:G.leader,turn:G.turn,win:G.win,top:G.top,pts:G.pts.slice(),phase:G.phase,seen:[]};
+      o<0?S.phase='sweep':play(S,p,o);
+      while(S.phase!=='over'){if(S.phase==='sweep')collect(S);else{const i=ai(S,S.turn);i<0?S.phase='sweep':play(S,S.turn,i)}}
+      const mine=S.pts.reduce((a,v,q)=>a+(foe(q,p)?0:v),0);score[k]+=mine+(mine>45?40:0);
+    });
+  }
+  return opt[score.indexOf(Math.max(...score))];
+}
+/* Ueli, dein Partner, spielt immer auf mittlerer Stufe */
+const think=(G,p)=>p%2===0||G.lvl==null||G.lvl===1?ai(G,p):G.lvl===2?smart(G,p):weak(G,p);
 /*END*/
 const $=id=>document.getElementById(id),NAMES=['Du','Vreni','Ueli','Beat'],SUIT=['Pik','Herz','Karo','Kreuz'];
 const L=r=>({11:'B',12:'D',13:'K',14:'A'}[r]||r),LONG=r=>({7:'Sieben',10:'Zehn',11:'Bauer',12:'Dame',13:'König',14:'Ass'}[r]||L(r));
@@ -452,10 +488,10 @@ function next(){
   if(G.phase==='over')return over();
   if(G.pend){if(fast()&&!flying)timer=setTimeout(pick,250);return}
   if(G.phase==='sweep')timer=setTimeout(()=>{const k=G.hands[0].length;collect(G);G.pend=Math.max(0,G.hands[0].length-k);next()},fast()?1150:1600);
-  else if(G.turn)timer=setTimeout(()=>{const i=ai(G,G.turn);i<0?G.phase='sweep':put(G.turn,i);next()},fast()?550:950);
+  else if(G.turn)timer=setTimeout(()=>{const i=think(G,G.turn);i<0?G.phase='sweep':put(G.turn,i);next()},fast()?550:950);
 }
 function put(p,i){play(G,p,i);fresh=G.table.length-1}
-function begin(n,tips){clearTimeout(timer);clearFly();for(const d of['end','learn','ask'])$(d).close();show();G=deal(n,tips?0:first%n);if(tips)G.tips=G.done=true;first++;next()}
+function begin(n,tips){clearTimeout(timer);clearFly();for(const d of['end','learn','ask'])$(d).close();show();G=deal(n,tips?0:first%n);G.lvl=lvl;if(tips){G.tips=G.done=true;G.lvl=1}first++;next()}
 $('deck').onclick=pick;
 function leave(){clearFly();clearTimeout(timer);G=null;$('end').close();$('game').hidden=true;$('start').hidden=false}
 function over(){
@@ -463,8 +499,9 @@ function over(){
   $('endT').textContent=won?(four?'Ihr gewinnt!':'Du gewinnst!'):four?'Vreni & Beat gewinnen':'Vreni gewinnt';
   $('endR').innerHTML=[[four?'Du & Ueli':'Du',a,0],[four?'Vreni & Beat':'Vreni',b,1]].sort((x,y)=>y[1]-x[1]).map(x=>`<div class="res"><span>${x[0]}${x[2]===G.last%2?' (letzter Stich)':''}</span><span class="num">${x[1]}</span></div>`).join('');
   let t={g:0,w:0};try{t=JSON.parse(localStorage.getItem('sepnitze'))||t}catch{}
-  if(!G.done){t.g++;if(won)t.w++;G.done=true;try{localStorage.setItem('sepnitze',JSON.stringify(t))}catch{}}
-  $('tally').textContent=`Deine Siege: ${t.w} von ${t.g}`;
+  const v=G.lvl??1;t.l=t.l||[{g:0,w:0},{g:t.g,w:t.w},{g:0,w:0}];
+  if(!G.done){t.g++;t.l[v].g++;if(won){t.w++;t.l[v].w++}G.done=true;try{localStorage.setItem('sepnitze',JSON.stringify(t))}catch{}}
+  $('tally').textContent=`Siege auf Stufe ${LV[v]}: ${t.l[v].w} von ${t.l[v].g}`;
   if(!$('end').open)$('end').showModal();
 }
 $('hand').onclick=e=>{const b=e.target.closest('button');if(dragged||!b||b.getAttribute('aria-disabled')||!G||G.turn||G.pend)return;
@@ -477,8 +514,11 @@ $('learnB').onclick=openLearn;$('learnX').onclick=()=>$('learn').close();$('lear
 $('learn').onclose=()=>{if(G&&!$('game').hidden)next()};
 $('list').onclick=e=>{const b=e.target.closest('button');if(b)b.dataset.l==='p'?begin(2,true):teach(+b.dataset.l)};$('again').onclick=()=>begin(G.n);
 $('home').onclick=leave;$('quit').onclick=()=>{$('opts').close();leave()};
+const LV=['Einfach','Mittel','Schwer'];let lvl=1;try{const v=localStorage.getItem('sepnitze-stufe');if(LV[v])lvl=+v}catch{}
+const levels=()=>document.querySelectorAll('.lv').forEach(e=>e.innerHTML=LV.map((t,i)=>`<button data-v="${i}" aria-pressed="${i===lvl}">${t}</button>`).join(''));levels();
+document.querySelectorAll('.lv').forEach(e=>e.onclick=x=>{const b=x.target.closest('button');if(!b)return;lvl=+b.dataset.v;try{localStorage.setItem('sepnitze-stufe',lvl)}catch{}levels();e.children[lvl].focus()});
 const label=()=>$('speed').textContent=`Tempo: ${speed}`;label();
-$('menu').onclick=()=>{clearTimeout(timer);$('opts').showModal()};
+$('menu').onclick=()=>{clearTimeout(timer);$('now').textContent=G.tut!=null?'Tutorial':G.tips?'Übungspartie':`Schwierigkeit: ${LV[G.lvl??1]}`;$('opts').showModal()};
 $('cont').onclick=()=>$('opts').close();$('opts').onclose=()=>{if(G&&!$('rules').open&&!$('learn').open)next()};
 $('rules').onclose=()=>{if(G)next()};
 $('speed').onclick=()=>{speed=fast()?'gemütlich':'schnell';label();try{localStorage.setItem('sepnitze-tempo',speed)}catch{}};
